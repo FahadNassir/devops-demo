@@ -15,7 +15,7 @@ app = FastAPI()
 
 @app.get("/")
 def root():
-    return {"status": "OK"}
+    return 1/0
 
 # @app.get("/data")
 # def get_data():
