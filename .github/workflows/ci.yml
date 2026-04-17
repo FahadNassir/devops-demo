@@ -17,3 +17,11 @@ jobs:
 
       - name: Build Docker image
         run: docker build -t devops-demo .
+      - name: Run container
+        run: docker run -d -p 8000:8000 devops-demo
+
+      - name: Wait for app to start
+        run: sleep 5
+
+      - name: Test API
+        run: curl -f http://localhost:8000/
